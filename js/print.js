@@ -1,7 +1,7 @@
 /* Impresión automática ESC/POS 58 mm. Solo actúa dentro de la APK. */
 (()=>{
 const C=BW.cfg,cap=window.Capacitor,activo=!!(cap&&cap.isNativePlatform&&cap.isNativePlatform());
-const KEY="bw_impresos";
+const KEY="lcp_impresos";
 const leer=()=>{try{return JSON.parse(localStorage.getItem(KEY))||{}}catch(_){return{}}};
 const marcar=k=>{const d=leer(),t=Date.now();for(const x in d)if(t-d[x]>7*864e5)delete d[x];d[k]=t;localStorage.setItem(KEY,JSON.stringify(d))};
 const limpio=s=>String(s==null?"":s).normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^\x20-\x7e\n]/g,"");

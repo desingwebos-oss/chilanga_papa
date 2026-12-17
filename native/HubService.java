@@ -1,4 +1,4 @@
-package com.bonywings.admin;
+package com.chilangapapa.admin;
 import android.app.*;
 import android.content.Intent;
 import android.os.*;

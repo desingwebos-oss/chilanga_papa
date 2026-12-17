@@ -1,4 +1,4 @@
-package com.bonywings.admin;
+package com.chilangapapa.admin;
 import android.Manifest;
 import android.bluetooth.*;
 import android.content.Intent;

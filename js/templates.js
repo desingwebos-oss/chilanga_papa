@@ -23,13 +23,13 @@ dialogs:`
   <div id="items"></div>
   <div class="tot"><span id="total">Total: $0</span></div><div class="min" id="minHint" hidden></div>
   <div class="field"><label>¿Cómo quieres tu pedido?</label><div class="tipos">${tipos}</div><div class="hint" id="tipoNota"></div></div>
-  <div class="field"><label>Tu nombre</label><input id="cliNombre" name="bw-n" placeholder="Ej: Carlos" autocomplete="off" autocapitalize="words"></div>
-  <div class="field"><label>WhatsApp o teléfono (10 dígitos)</label><input id="cliTel" name="bw-t" type="tel" inputmode="numeric" placeholder="Ej: 55 1234 5678" autocomplete="off"><div class="hint">Solo lo usamos para avisarte o resolver dudas de tu pedido.</div></div>
-  <div class="field" id="fLugar" hidden><label id="lugarLbl"></label><input id="cliLugar" name="bw-l" autocomplete="off"><div class="hint">Incluye referencias para llegar más rápido</div><button type="button" id="geoBtn" class="btn-geo">📍 Compartir mi ubicación</button><div class="hint" id="geoHint"></div></div>
+  <div class="field"><label>Tu nombre</label><input id="cliNombre" name="lcp-n" placeholder="Ej: Carlos" autocomplete="off" autocapitalize="words"></div>
+  <div class="field"><label>WhatsApp o teléfono (10 dígitos)</label><input id="cliTel" name="lcp-t" type="tel" inputmode="numeric" placeholder="Ej: 55 1234 5678" autocomplete="off"><div class="hint">Solo lo usamos para avisarte o resolver dudas de tu pedido.</div></div>
+  <div class="field" id="fLugar" hidden><label id="lugarLbl"></label><input id="cliLugar" name="lcp-l" autocomplete="off"><div class="hint">Incluye referencias para llegar más rápido</div><button type="button" id="geoBtn" class="btn-geo">📍 Compartir mi ubicación</button><div class="hint" id="geoHint"></div></div>
   <div class="field"><label>¿Cómo pagas?</label><div class="pagos"><button type="button" class="pago" data-pago="efectivo"><span>💵</span>Efectivo</button><button type="button" class="pago" data-pago="transferencia"><span>🏦</span>Transferencia</button><button type="button" class="pago" data-pago="tarjeta"><span>💳</span>Tarjeta</button></div><div class="hint" id="pagoNota">Elige cómo vas a pagar</div></div>
-  <div class="field" id="fPaga" hidden><label>¿Con cuánto pagas? (vacío si pagas exacto)</label><input id="cliPaga" name="bw-p" inputmode="numeric" placeholder="Ej: 500" autocomplete="off"></div>
-  <div class="field"><label>Notas del pedido (opcional)</label><textarea id="notas" name="bw-o" autocomplete="off" placeholder="Ej: salsa aparte, sin cebolla..."></textarea></div>
-  <div class="captcha"><span>Confirma: escribe <b>${C.captcha}</b></span><input id="captcha" name="bw-c" placeholder="${C.captcha}" autocomplete="off"></div>
+  <div class="field" id="fPaga" hidden><label>¿Con cuánto pagas? (vacío si pagas exacto)</label><input id="cliPaga" name="lcp-p" inputmode="numeric" placeholder="Ej: 500" autocomplete="off"></div>
+  <div class="field"><label>Notas del pedido (opcional)</label><textarea id="notas" name="lcp-o" autocomplete="off" placeholder="Ej: salsa aparte, sin cebolla..."></textarea></div>
+  <div class="captcha"><span>Confirma: escribe <b>${C.captcha}</b></span><input id="captcha" name="lcp-c" placeholder="${C.captcha}" autocomplete="off"></div>
   <input id="honey" type="text" style="position:absolute;left:-9999px;top:-9999px" tabindex="-1" autocomplete="off">
   <div class="alert">Tu pedido llega <b>directo a nuestra cocina</b> y lo sigues aquí mismo en tiempo real. Si algo falta o hay dudas, te escribimos o llamamos al número que dejes. Pedidos mayores a $200 o clientes nuevos pueden requerir anticipo del 50%. Los pedidos falsos se cancelan.</div>
   <button id="send" class="send" type="button">Enviar pedido</button>

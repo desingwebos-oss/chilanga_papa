@@ -138,7 +138,7 @@ Object.entries(variantes).forEach(([k,l])=>{
 });
 if(sinCategoria.length)console.warn("Productos sin categoría:",sinCategoria);
 
-const MENU_CACHE_KEY="bw_menu_cache";
+const MENU_CACHE_KEY="lcp_menu_cache";
 function applyOverride(data,save=true){
   if(!data||typeof data!=="object")return false;
   const prices=data.prices&&typeof data.prices==="object"?data.prices:{};

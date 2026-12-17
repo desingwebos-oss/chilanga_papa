@@ -10,10 +10,10 @@ manifest.webmanifest        Manifiesto PWA del cliente
 sw.js                       Service Worker (caché estático y SDK Firebase)
 firestore.rules             Reglas de seguridad por rol (pedidos, usuarios, config)
 SETUP.md                    Guía de Firebase, roles, APK y firma fija
-capacitor.config.json       Configuración Capacitor (com.bonywings.admin)
+capacitor.config.json       Configuración Capacitor (com.chilangapapa.admin)
 package.json                Scripts www / android / sync
 .github/workflows/apk.yml   Compilación automática Release firmada con GitHub Secrets
-assets/bw_icon.png          Ícono oficial de la APK
+assets/lcp_icon.png          Ícono oficial de la APK
 native/                     Plugin Bluetooth Clásico (BtPrinterPlugin, HubService, MainActivity)
 scripts/                    Empaquetado www.js (solo admin.html) y android.js (ícono, permisos, versionCode)
 css/                        Estilos (main, order, theme-dark, track, admin)

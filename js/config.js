@@ -44,9 +44,8 @@ window.BW={cfg:{
   ],
   /* Conexión de pedidos. Pega aquí la configuración de tu proyecto Firebase (ver SETUP.md).
      Si apiKey queda vacío la app funciona en MODO PRUEBA: los pedidos solo se guardan en este navegador. */
-  /* ⚠️ Las llaves de abajo son las del proyecto Firebase que ya tenías. Si La Chilanga Papa usará su propio proyecto, reemplázalas (SETUP.md). */
   backend:{
-    firebase:{apiKey:"AIzaSyCQItRxrgLlVhgwT8DstzuHDp2Mn1zDJpc",authDomain:"bonywings-56d9c.firebaseapp.com",projectId:"bonywings-56d9c",appId:"1:727744159907:web:3be3b883ca86b65bac9f16"},
+    firebase:{apiKey:"",authDomain:"",projectId:"",appId:""},
     coleccion:"pedidos",
     demoPass:"chilanga2026"
   }

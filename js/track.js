@@ -1,7 +1,7 @@
 /* Seguimiento del pedido para el cliente (incluye cola offline anti-duplicados). */
 (()=>{
 const C=BW.cfg,U=BW.u,$=id=>document.getElementById(id);
-const KEY="bw_mis_pedidos",VIDA=6*3600*1000;
+const KEY="lcp_mis_pedidos",VIDA=6*3600*1000;
 const data={},offs={};let shown=null;
 const load=()=>{try{return JSON.parse(localStorage.getItem(KEY)||"[]").filter(x=>Date.now()-x.t<VIDA)}catch(_){return[]}};
 const save=l=>{try{localStorage.setItem(KEY,JSON.stringify(l.slice(0,10)))}catch(_){}};

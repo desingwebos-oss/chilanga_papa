@@ -18,15 +18,15 @@ Mientras `backend.firebase.apiKey` esté vacío en `js/config.js`, la app corre 
 - `repartidor`: **solo lectura** en la PWA (`admin.html`), mostrando únicamente sus pedidos asignados en estado `enviada` con datos del cliente, distancia y botón de Maps.
 
 ## 3. APK Admin con firma fija e impresión Bluetooth
-La APK compila únicamente `admin.html` (solo Admin) usando `.github/workflows/apk.yml` y el ícono `assets/bw_icon.png`.
+La APK compila únicamente `admin.html` (solo Admin) usando `.github/workflows/apk.yml` y el ícono `assets/lcp_icon.png`.
 1. Genera tu keystore fijo una sola vez en una PC con Java:
    ```bash
-   keytool -genkey -v -keystore bony-release.keystore -alias bonyadmin -keyalg RSA -keysize 2048 -validity 10000
+   keytool -genkey -v -keystore chilanga-release.keystore -alias chilangaadmin -keyalg RSA -keysize 2048 -validity 10000
    ```
-2. Convierte `bony-release.keystore` a Base64 y agrega en GitHub (**Settings → Secrets and variables → Actions**):
+2. Convierte `chilanga-release.keystore` a Base64 y agrega en GitHub (**Settings → Secrets and variables → Actions**):
    - `KEYSTORE_BASE64`
    - `KEYSTORE_PASSWORD`
-   - `KEY_ALIAS` (`bonyadmin`)
+   - `KEY_ALIAS` (`chilangaadmin`)
    - `KEY_PASSWORD`
 3. Trabaja siempre en una **rama nueva** (nunca directo a `main`) y combina por Pull Request. Al compilar en GitHub Actions, descarga `chilanga-papa-admin-release` (`app-release.apk`). Las siguientes versiones se actualizarán encima sin desinstalar.
 4. En el teléfono Admin, empareja por Bluetooth la impresora térmica de 58 mm de Caja (`66:32:38:23:B0:27`) y opcionalmente las de estación desde **🖨️ Impresoras**.

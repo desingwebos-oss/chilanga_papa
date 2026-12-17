@@ -1,5 +1,5 @@
 {
- "name": "bony-wings-admin",
+ "name": "chilanga-papa-admin",
  "private": true,
  "scripts": {
   "www": "node scripts/www.js",

@@ -3,12 +3,12 @@
 const C=BW.cfg,B=C.backend,COL=B.coleccion||"pedidos",UCOL="usuarios",CCOL="config";
 const real=!!(B.firebase&&B.firebase.apiKey&&B.firebase.projectId);
 const needAuth=!!document.documentElement.hasAttribute("data-admin");
-const QKEY="bw_offline_queue",PKEY="bw_printers_cfg";
+const QKEY="lcp_offline_queue",PKEY="lcp_printers_cfg";
 
 const readQ=()=>{try{return JSON.parse(localStorage.getItem(QKEY)||"[]")}catch(_){return[]}};
 const writeQ=q=>{try{localStorage.setItem(QKEY,JSON.stringify(q))}catch(_){}};
 const emitQ=det=>{try{window.dispatchEvent(new CustomEvent("bw:queue",{detail:det||{queue:readQ()}}))}catch(_){}};
-const genId=o=>`bw_${o.createdAt}_${String(o.folio||"").replace(/[^a-zA-Z0-9]/g,"")}_${Math.random().toString(36).slice(2,7)}`;
+const genId=o=>`lcp_${o.createdAt}_${String(o.folio||"").replace(/[^a-zA-Z0-9]/g,"")}_${Math.random().toString(36).slice(2,7)}`;
 
 function applyCachedPrinters(){
   try{
@@ -293,7 +293,7 @@ function firebaseStore(){
 
 /* ---------- MODO PRUEBA (solo este navegador) ---------- */
 function demoStore(){
-  const KEY="bw_demo_orders",AUTH="bw_demo_admin",UKEY="bw_demo_users",MKEY="bw_menu_cache";
+  const KEY="lcp_demo_orders",AUTH="lcp_demo_admin",UKEY="lcp_demo_users",MKEY="lcp_menu_cache";
   let mem={};
   const read=()=>{try{return JSON.parse(localStorage.getItem(KEY)||"{}")}catch(_){return mem}};
   const write=o=>{mem=o;try{localStorage.setItem(KEY,JSON.stringify(o))}catch(_){}};
@@ -307,7 +307,7 @@ function demoStore(){
   const readU=()=>{try{const l=JSON.parse(localStorage.getItem(UKEY)||"null");return Array.isArray(l)&&l.length?l:seedUsers}catch(_){return seedUsers}};
   const writeU=u=>{try{localStorage.setItem(UKEY,JSON.stringify(u))}catch(_){}};
   const subs=new Set(),emit=()=>subs.forEach(f=>{try{f()}catch(e){console.error(e)}});
-  const bc="BroadcastChannel" in window?new BroadcastChannel("bw_demo"):null;
+  const bc="BroadcastChannel" in window?new BroadcastChannel("lcp_demo"):null;
   if(bc)bc.onmessage=emit;
   addEventListener("storage",e=>{if([KEY,AUTH,UKEY,MKEY].includes(e.key))emit()});
   const notify=()=>{emit();if(bc)bc.postMessage(1)};

@@ -1,4 +1,4 @@
-const fs=require("fs"),path=require("path"),dir="android/app/src/main/",pkg=dir+"java/com/bonywings/admin/";
+const fs=require("fs"),path=require("path"),dir="android/app/src/main/",pkg=dir+"java/com/chilangapapa/admin/";
 for(const f of fs.readdirSync("native"))fs.copyFileSync("native/"+f,pkg+f);
 
 const perms=[
@@ -18,20 +18,20 @@ if(!m.includes("HubService")){
      .replace("</application>",'<service android:name=".HubService" android:exported="false" android:foregroundServiceType="connectedDevice"/>\n</application>');
 }
 
-/* Reemplazar icono de la APK con assets/bw_icon.png en drawable y mipmaps */
+/* Reemplazar icono de la APK con assets/lcp_icon.png en drawable y mipmaps */
 fs.mkdirSync(dir+"res/drawable-nodpi",{recursive:true});
-fs.copyFileSync("assets/bw_icon.png",dir+"res/drawable-nodpi/bw_icon.png");
+fs.copyFileSync("assets/lcp_icon.png",dir+"res/drawable-nodpi/lcp_icon.png");
 const resDir=dir+"res/";
 for(const entry of fs.readdirSync(resDir)){
   const full=path.join(resDir,entry);
   if(entry==="mipmap-anydpi-v26"){fs.rmSync(full,{recursive:true,force:true});continue;}
   if(entry.startsWith("mipmap-")){
     for(const file of fs.readdirSync(full)){
-      if(file.startsWith("ic_launcher")&&/\.(png|webp)$/i.test(file))fs.copyFileSync("assets/bw_icon.png",path.join(full,file));
+      if(file.startsWith("ic_launcher")&&/\.(png|webp)$/i.test(file))fs.copyFileSync("assets/lcp_icon.png",path.join(full,file));
     }
   }
 }
-m=m.replace(/android:(icon|roundIcon)="[^"]*"/g,'android:$1="@drawable/bw_icon"');
+m=m.replace(/android:(icon|roundIcon)="[^"]*"/g,'android:$1="@drawable/lcp_icon"');
 fs.writeFileSync(dir+"AndroidManifest.xml",m);
 
 /* Incrementar versionCode en CI para permitir actualizar APK sin desinstalar */

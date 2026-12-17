@@ -1,4 +1,4 @@
-package com.bonywings.admin;
+package com.chilangapapa.admin;
 import android.os.Bundle;
 import android.view.WindowManager;
 import com.getcapacitor.BridgeActivity;
