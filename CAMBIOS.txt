@@ -1,0 +1,23 @@
+MODIFICADO: README.md
+MODIFICADO: SETUP.md
+MODIFICADO: admin.html
+MODIFICADO: admin.webmanifest
+MODIFICADO: capacitor.config.json
+MODIFICADO: firestore.rules
+MODIFICADO: img/brand/icon-192.png
+MODIFICADO: img/brand/icon-512.png
+MODIFICADO: img/brand/logo.png
+MODIFICADO: img/brand/og-image.jpg
+MODIFICADO: index.html
+MODIFICADO: js/admin.js
+MODIFICADO: js/catalog.js
+MODIFICADO: js/config.js
+MODIFICADO: js/print.js
+MODIFICADO: js/store.js
+MODIFICADO: js/templates.js
+MODIFICADO: js/track.js
+MODIFICADO: js/ui.js
+MODIFICADO: manifest.webmanifest
+MODIFICADO: native/HubService.java
+MODIFICADO: sw.js
+NUEVO/REEMPLAZADO: img/menu/* (fotos de productos de La Chilanga Papa)
