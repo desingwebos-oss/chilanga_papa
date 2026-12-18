@@ -118,3 +118,10 @@ textarea{width:100%;margin-top:14px;border:1.5px solid var(--linea);border-radiu
 .hero{max-width:420px;margin:0 auto;border-radius:50%!important}
 .tot{display:flex;justify-content:space-between;font-weight:800;font-size:18px;margin-top:12px}
 .min{color:var(--rojo);font-size:13px;font-weight:700;margin-top:6px}
+
+/* Productos en lista vertical */
+.rail{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));justify-items:center;overflow:visible;scroll-snap-type:none;overscroll-behavior:auto}
+.rail .card{width:100%;max-width:420px}
+.arrows{display:none!important}
+/* Portada rectangular */
+.hero{display:block;width:100%;max-width:720px;height:auto;aspect-ratio:1200/630;border-radius:18px!important}
