@@ -45,7 +45,7 @@ window.BW={cfg:{
   /* Conexión de pedidos. Pega aquí la configuración de tu proyecto Firebase (ver SETUP.md).
      Si apiKey queda vacío la app funciona en MODO PRUEBA: los pedidos solo se guardan en este navegador. */
   backend:{
-    firebase:{apiKey:"",authDomain:"",projectId:"",appId:""},
+    firebase:{apiKey:"AIzaSyAy55qG-mWjyZwSmKEKnSjaKjIcwlKbZ2c",authDomain:"chilanga-papa.firebaseapp.com",projectId:"chilanga-papa",appId:"1:393400663251:web:040f159f4be90865d3e826"},
     coleccion:"pedidos",
     demoPass:"chilanga2026"
   }
